@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobQuest - Your Career Journey Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <div class="logo-icon">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="8" width="24" height="16" rx="3" fill="currentColor" opacity="0.2"/>
+              <rect x="6" y="10" width="20" height="2" rx="1" fill="currentColor"/>
+              <rect x="6" y="14" width="14" height="2" rx="1" fill="currentColor"/>
+              <rect x="6" y="18" width="10" height="2" rx="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <h1>JobQuest</h1>
+        </div>
+        <div class="header-subtitle">
+          Track your career journey with style
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Add Job Section -->
+      <section class="add-job-section">
+        <div class="section-header">
+          <h2>Add New Application</h2>
+          <p>Keep track of your job applications and their current status</p>
+        </div>
+        
+        <form id="job-form" class="job-form">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="jobTitle">Job Title</label>
+              <input type="text" id="jobTitle" placeholder="e.g. Senior Software Engineer" required />
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" placeholder="e.g. Google, Microsoft" required />
+            </div>
+            
+            <div class="form-group">
+              <label for="status">Application Status</label>
+              <select id="status" required>
+                <option value="">Select Status</option>
+                <option value="Applied">📝 Applied</option>
+                <option value="Interviewing">💼 Interviewing</option>
+                <option value="Offer">🎉 Offer</option>
+                <option value="Rejected">❌ Rejected</option>
+              </select>
+            </div>
+          </div>
+          
+          <button type="submit" class="submit-btn">
+            <span class="btn-text">Add Application</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M10 4V16M4 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </form>
+      </section>
+
+      <!-- Jobs Table Section -->
+      <section class="jobs-section">
+        <div class="section-header">
+          <h2>Your Applications</h2>
+          <p>Manage and track all your job applications in one place</p>
+        </div>
+        
+        <div class="table-container">
+          <table id="job-table" class="jobs-table">
+            <thead>
+              <tr>
+                <th>Position</th>
+                <th>Company</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="job-table-body">
+              <!-- Jobs will be inserted here -->
+            </tbody>
+          </table>
+          
+          <div id="empty-state" class="empty-state" style="display: none;">
+            <div class="empty-icon">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="28" fill="currentColor" opacity="0.1"/>
+                <path d="M24 28H40V36H24V28Z" fill="currentColor" opacity="0.3"/>
+                <path d="M28 24V40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <path d="M36 24V40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>No applications yet</h3>
+            <p>Start tracking your job applications by adding your first one above!</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2025 JobQuest. Built with ❤️ for job seekers everywhere.</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
